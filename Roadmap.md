@@ -5,3 +5,4 @@
 ## For future releases
 * `talk` in `enunciate` module
 * All possible decoded messages in binary
+* Morse tutor
